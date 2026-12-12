@@ -1,0 +1,4 @@
+close-up skin detail of a Homoeterian aboriginal (canon: "Sfera Predela"), medium-bronze complexion #A59F8F, looks #9E9571 under the native star light (ambient #F4EDC7), iron-based (warm undertone) #B84C42 visible in shadows, dense melanin shield 0.33 evolved under UV factor 0.288, fine epidermal ridges and pores (density 0.76), large-scale mottling ~5.3 cm patches (contrast 0.70) matching #8B735D terrain dust, smooth mammal-like dermis (10% coverage), matte finish with subtle sheen 0.20, subsurface scattering tinted #AF7265, no body hair, photorealistic alien skin texture, high detail
+
+--- NEGATIVE PROMPT ---
+pink human skin, rosy cheeks, blush makeup, sunburn, freckles, glossy plastic skin, waxy doll surface, uniform airbrushed tone, body hair, wet shine, human makeup, wrong undertone
