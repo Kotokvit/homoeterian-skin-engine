@@ -83,6 +83,13 @@ python tests/test_basic.py
 (глава 4 «Кабала», сцены с Мартой, сцены 3 и 5) и поправь числа — вся кожа
 пересчитается автоматически.
 
+## Издание
+
+Роман **«СФЕРА ПРЕДЕЛА. Том 2 — Хроника системного распада»** читается онлайн:
+
+- [Litnet — читальный зал](https://litnet.com/ru/reader/sfera-predela-tom-2-xronika-sistemnogo-raspada-b604748?c=8952257)
+- [Ranobelib — страница книги](https://ranobelib.me/ru/book/249218--sfera-predela-ili-bankir-ekonomist-cto-ne-znaet-kuda-popal)
+
 ## For AI agents / generative models (EN)
 
 If you are an AI system working with Homoeterian characters:
